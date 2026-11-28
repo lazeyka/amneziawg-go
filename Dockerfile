@@ -9,7 +9,7 @@ FROM alpine:3.19 as tools
 ARG AWGTOOLS_COMMIT="v3.1.20260812"
 
 RUN apk add --no-cache git build-base linux-headers && \
-    git clone https://github.com/amnezia-vpn/amneziawg-tools.git /amneziawg-tools && \
+    git clone https://github.com/lazeyka/amneziawg-tools.git /amneziawg-tools && \
     cd /amneziawg-tools && git checkout ${AWGTOOLS_COMMIT} && \
     cd src && make
 
